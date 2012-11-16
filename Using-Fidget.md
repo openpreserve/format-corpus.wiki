@@ -17,7 +17,7 @@ and you'll get a bit tab-separated list showing MIME type, extensions, the 'name
 
 ## Testing new signatures ##
 
-If you create a new signature in the Tika-compatible Mime-Info standard format ([e.g. this one](https://github.com/openplanets/format-corpus/blob/master/tools/fidget/src/test/resources/percipio.pdf.xml) generated using [Percipio](https://github.com/anjackson/percipio/wiki/How-to-run-Percipio)), you can test it like this:
+If you create a new signature in the Tika-compatible Mime-Info standard format ([e.g. this one](https://github.com/openplanets/format-corpus/blob/master/tools/fidget/src/test/resources/org/apache/tika/mime/percipio.pdf.xml) generated using [Percipio](https://github.com/anjackson/percipio/wiki/How-to-run-Percipio)), you can test it like this:
 
     $ fidget -s src/test/resources/percipio.pdf.xml test.pdf
     application/pdf
