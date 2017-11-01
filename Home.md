@@ -2,8 +2,13 @@
 
 * [Without Needing to Know The Command Line](https://github.com/openpreserve/format-corpus/wiki/Contributing-Format-Samples-Without-Needing-to-Know-the-Command-Line)
 * [Notes on the Command Line Alternative](https://gist.github.com/ross-spencer/b25daaad9d99ef067b4d0ec58c718e26)*
+* [CurateCAMP 2012 Notes](https://wiki.curatecamp.org/index.php/Collecting_format_ID_test_files)
 
-***NB**: This still needs work to include branching._
+***NB**: This still needs work to include branching.
+
+## Suggested Metadata
+
+* [Proposed Metadata Template](https://github.com/openpreserve/format-corpus/blob/master/metadata-template.ext.md)
 
 ## Tools for Testing Signatures
 
