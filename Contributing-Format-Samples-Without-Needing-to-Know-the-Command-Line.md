@@ -4,7 +4,7 @@ Contributing can be done via the command line through tools such as GIT, but it 
 
 Fortunately it is all possible via GitHub itself. 
 
-## Pr-requisites 
+## Pre-requisites 
 
 * A GitHub account
 * You know what GitHub is
@@ -30,7 +30,7 @@ GitHub will give you a choice of repositories to fork into if you have more than
 
 ![Choose your repository](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-clone-two.png)
 
-Finally, confirmation can be seen that the repository has been forked when you look in the top right corner of the user interface. It will read:
+Confirmation can be seen that the repository has been forked when you look in the top-left corner of the user interface. It will read:
 
      forked from openpreserve/format-corpus
 
