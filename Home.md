@@ -14,3 +14,8 @@
 
 * For testing signatures see [[Using Fidget]]
 * For adding custom signatures to Siegfried's corpus see [Customising Siegfried using Roy](https://github.com/richardlehane/siegfried/wiki/Building-a-signature-file-with-ROY#customisable)
+
+## Tools for Creating Signatures
+
+* [Signature Development Utility (PRONOM)](http://www.nationalarchives.gov.uk/pronom/sigdev/index.htm)
+* [Signature Development Guide (TNA)](https://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf)
