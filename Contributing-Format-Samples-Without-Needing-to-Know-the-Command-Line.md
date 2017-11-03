@@ -128,11 +128,11 @@ There is room here to:
 * Add a message annotating your changes.
 * Review your changes.
 
-Once you're happy what you see is what you've done (a common gotcha might be accidentally doing more on the branch than anticipated).
-
 **NB:** GitHub has made this as easy as possible, but if you don't see the same options, or your pull-request isn't showing, maybe check out the options under:
 
 _'Create a new pull request by comparing changes across two branches. If you need to, you can also compare across forks.'_
+
+Once you're happy what you see is what you've done (a common gotcha might be accidentally doing more on the branch than anticipated).
 
 Click 'Create pull request'. 
 
