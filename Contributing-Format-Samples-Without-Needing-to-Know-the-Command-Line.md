@@ -84,7 +84,7 @@ There are three reasons for this:
 2. We can add contextual information that will help users to reuse our files.
 3. We have explicitly waived our rights to these files so that others can reuse them.
 
-Once you've typed this information, add typed a commit message (also highlighted). Click 'Commit changes'.
+Once you've typed this information, and typed a commit message (also highlighted). Click 'Commit changes'.
 
 A commit message is programmer speak for adding a provenance note or audit trail to the files we're working with. It helps them to see where something has changed, and how it was changed in the past if that information is ever needed. 
 
