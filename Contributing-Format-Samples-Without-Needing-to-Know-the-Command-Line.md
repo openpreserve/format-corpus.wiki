@@ -162,4 +162,4 @@ We've just done our bit for the community and the tools we're all using.
 
 ![Well done! ](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-well-done.gif)
 
-_*GIF is a [#GIFITUP2016](https://giphy.com/gifs/gifitup-art-dance-3o6ZtrdOreJPnJS5a0) entry by Lorena Colme_
+_*GIF is a [#GIFITUP2016](https://giphy.com/gifs/gifitup-art-dance-3o6ZtrdOreJPnJS5a0) entry by Lorena Colme (Rosa Fiori) from Lavis, Trento, Italy. [Source material](https://dp.la/item/862318614ef1efbfab7a59b850b4f989) from the Yale University Art Gallery via ArtStor via DPLA._
