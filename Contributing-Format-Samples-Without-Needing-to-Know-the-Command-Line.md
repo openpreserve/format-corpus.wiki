@@ -80,7 +80,7 @@ The name README.md is the first file that we're creating. We CANNOT add our samp
 
 There are three reasons for this:
 
-1. README.md is rendered by GitHub so it provides immediate context for users accessing a repository. '.md' stands for [Markdown](https://guides.github.com/features/mastering-markdown/) and so it can be formatted using Markdown syntax.
+1. README.md is rendered by GitHub so it provides immediate context for users accessing a repository _('.md' stands for [Markdown](https://guides.github.com/features/mastering-markdown/) and so it can be formatted using Markdown syntax.)_.
 2. We can add contextual information that will help users to reuse our files.
 3. We have explicitly waived our rights to these files so that others can reuse them.
 
