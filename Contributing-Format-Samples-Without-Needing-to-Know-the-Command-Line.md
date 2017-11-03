@@ -1,4 +1,4 @@
-Contributing to the Open Preserve file format corpus helps the community continue to test its format based tool corpus, e.g. format identification, or validation. The corpus of files can also be used to test repository workflows from transfer through to SIP and AIP generation.
+Contributing to the Open Preserve file format corpus helps the community continue to test its format based tool corpus, e.g. format identification, or validation. The corpus of files can also be used to test repository workflows from transfer through to SIP (submission information package) and AIP (archival information package) generation.
 
 Contributing can be done via the command line through tools such as [Git](https://en.wikipedia.org/wiki/Git), but it isn't always feasible for someone to have this installed, e.g. in government environments. It isn't always feasible for everyone to know how-to.
 
