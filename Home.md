@@ -14,6 +14,7 @@
 
 * For testing signatures see [[Using Fidget]]
 * For adding custom signatures to Siegfried's corpus see [Customising Siegfried using Roy](https://github.com/richardlehane/siegfried/wiki/Building-a-signature-file-with-ROY#customisable)
+* COPTR entry for the Signature Development Utility featuring [Siegfried customisation instructions](http://coptr.digipres.org/PRONOM_Signature_Development_Utility)
 
 ## Tools for Creating Signatures
 
