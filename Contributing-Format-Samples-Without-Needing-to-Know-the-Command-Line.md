@@ -16,7 +16,7 @@ Fortunately it is all possible via GitHub itself.
 
 ### Step 1: 
 
-**Summary:** Locate the format-corpus repository. It is where we will begin our journey.
+_**Summary:** Locate the format-corpus repository. It is where we will begin our journey._
 
 If you're reading this Wiki then you've pretty much already completed Step 1. Find the [Open Preserve Format Corpus](https://github.com/openpreserve/format-corpus):
 
@@ -24,7 +24,7 @@ If you're reading this Wiki then you've pretty much already completed Step 1. Fi
 
 ### Step 2: 
 
-**Summary:** Fork the repository to our own GitHub account. This is the way GitHub manages submissions to a project from an external source. This way we don't have to be part of the Open Preservation Foundation but we can still contribute. We can make also additions to the repository without impacting anyone else using the format-corpus. 
+_**Summary:** Fork the repository to our own GitHub account. This is the way GitHub manages submissions to a project from an external source. This way we don't have to be part of the Open Preservation Foundation but we can still contribute. We can make also additions to the repository without impacting anyone else using the format-corpus. _
 
 Now you have to fork the repository into your existing, or new, GitHub account. A fork is like cloning, except the folks at Git already used the word clone for something else! 
 
@@ -42,7 +42,7 @@ Confirmation can be seen that the repository has been forked when you look in th
 
 ### Step 3:
 
-**Summary:** Create a 'branch' in your newly forked repository for each discrete set of files that you want to contribute. In most cases, this will just be a small one-off collection.
+_**Summary:** Create a 'branch' in your newly forked repository for each discrete set of files that you want to contribute. In most cases, this will just be a small one-off collection._
 
 The process we are following is called ['Creating a Pull Request'](https://help.github.com/articles/creating-a-pull-request/) and it is central to open source development using Git and GitHub. In fact! Once you crack this, you'll be one step closer to contributing to a whole host of projects! 
 
@@ -66,37 +66,43 @@ If you're happy the branch has been created, click the button that reads 'Create
 
 ### Step 4
 
-**Summary:** Now that we've set up a new branch, we have to create a place to put our files. To do this, we will create a README.md file with information about what we're submitting. Once we've done this we will also be able to attach our file, or files.
+_**Summary:** Now that we've set up a new branch, we have to create a place to put our files. To do this, we will create a README.md file with information about what we're submitting. Once we've done this we will also be able to attach our file, or files._
 
 We need somewhere to add our files on this branch. Let's create a structure with the following path:
 
-     disk-images/hfs/artefactual
+     disk-images/hfs/artefactual/README.md
 
 After clicking 'Create new file' we can type it in. Directory names will appear in blue next to the input-box after each slash. 
 
 ![Initiate a new README.md](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-initiate.png)
 
-We have also types a filename, 'README.md' and added some information to this. 
+The name README.md is the file we're creating. We have added some information to it in the same step. 
 
-There are three reasons we have done this:
+There are three reasons for this:
 
-1. README.md is rendered by GitHub so it immediately provides context for users accessing a repository.
+1. README.md is rendered by GitHub so it provides immediate context for users accessing a repository.
 2. We can add contextual information that will help users to reuse our files.
-3. We have explicitly waived our rights to these files so that other's can reuse them.
+3. We have explicitly waived our rights to these files so that others can reuse them.
 
-Once you've typed this information, add a commit message and click 'Commit changes'.
+Once you've typed this information, add typed a commit message (also highlighted). Click 'Commit changes'.
 
-A commit message is programmer speak for adding a provenance note or audit trail to the files we're working with. It helps them to see where something has changed in the past and how if that information is ever needed. 
+A commit message is programmer speak for adding a provenance note or audit trail to the files we're working with. It helps them to see where something has changed, and how it was changed in the past if that information is ever needed. 
 
 ### Step 5
 
-Now we have this new structure to our cloned and branched repository, we can add our sample files to that location. In the image below I am adding two on behalf of Artefactual. 
+_**Summary:** We have a small area to upload files to now. Let's do that!_
+
+Now we have this new structure to our cloned, and branched, repository, we can add our sample files to that location. In the image below I am adding two disk-images on behalf of Artefactual. 
 
 ![Adding two files to the repository](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-adding-files.png)
+
+Uploads might be quite familiar to many through other tools like Dropbox or Google Drive. We just drag-and-drop from our hard disk.
 
 GitHub has a flashy progress bar to help us see how we're doing. Like before, add a commit message and click 'Commit changes'.
 
 ### Step 6
+
+_**Summary:** GitHub is going to help us. It knows that we might want to submit a pull request so let's click one of those options to see what happens._
 
 We're almost done. The process up until now will help GitHub recognize that we've changed the state of this repository (done something to it), and now we might want to submit a pull request.
 
@@ -106,9 +112,13 @@ _The tab reading 'Pull requests (0)' is for requests against this repository whi
 
 ![Pull request options](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-pull.png)
 
+Click 'Compare & pull request'.
+
 ### Step 7
 
-The 'Open a pull request' dialog will option and there's a lot to look at:
+_**Summary:** Now we're going to review what we've done to the repository so far and submit it for consideration to the Open Preserve Format-Corpus._
+
+The 'Open a pull request' dialog will open and there's a lot to look at:
 
 ![Opening a pull request](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-pull-options.png)
 
@@ -130,6 +140,8 @@ Click 'Create pull request'.
 
 ### Step 8
 
+_**Summary:** Let's take a look again at our submission in the original repository. We can use this page in GitHub to communicate with the repository maintainers._
+
 Finally, you can see your pull request in the original repository. Remember the tab 'Pull requests (0)' well, you've added a one to whatever that number was.
 
 ![A complete pull request](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-complete.png)
@@ -137,6 +149,8 @@ Finally, you can see your pull request in the original repository. Remember the 
 Pretty cool eh?
 
 ### Step 9
+
+_**Summary:** Keep an eye on your emails! If the maintainer has any questions you'll see an update there. importantly, when the pull-request is accepted, you'll get an update too - the process will be complete._
 
 We're not done just yet! 
 
