@@ -76,11 +76,11 @@ After clicking 'Create new file' we can type it in. Directory names will appear 
 
 ![Initiate a new README.md](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-initiate.png)
 
-The name README.md is the file we're creating. We have added some information to it in the same step. 
+The name README.md is the first file that we're creating. We CANNOT add our sample-files without a README.md (or other simple file like this). We have added some information to it in the same step. 
 
 There are three reasons for this:
 
-1. README.md is rendered by GitHub so it provides immediate context for users accessing a repository.
+1. README.md is rendered by GitHub so it provides immediate context for users accessing a repository. '.md' stands for [Markdown](https://guides.github.com/features/mastering-markdown/) and so it can be formatted using Markdown syntax.
 2. We can add contextual information that will help users to reuse our files.
 3. We have explicitly waived our rights to these files so that others can reuse them.
 
@@ -96,7 +96,7 @@ Now we have this new structure to our cloned, and branched, repository, we can a
 
 ![Adding two files to the repository](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-adding-files.png)
 
-Uploads might be quite familiar to many through other tools like Dropbox or Google Drive. We just drag-and-drop from our hard disk.
+Uploads might be quite familiar to many through other tools like Dropbox or Google Drive. We just drag-and-drop from our computer.
 
 GitHub has a flashy progress bar to help us see how we're doing. Like before, add a commit message and click 'Commit changes'.
 
