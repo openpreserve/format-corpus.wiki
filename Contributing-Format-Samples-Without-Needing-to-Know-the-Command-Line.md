@@ -1,6 +1,6 @@
-Contributing to the Open Preserve file format corpus helps the community continue to test its format based tool corpus, e.g. format identification, or validation. 
+Contributing to the Open Preserve file format corpus helps the community continue to test its format based tool corpus, e.g. format identification, or validation. The corpus of files can also be used to test repository workflows from transfer through to SIP and AIP generation.
 
-Contributing can be done via the command line through tools such as GIT, but it isn't always feasible for someone to have this installed, e.g. in government environments, or to know how-to.
+Contributing can be done via the command line through tools such as [Git](https://en.wikipedia.org/wiki/Git), but it isn't always feasible for someone to have this installed, e.g. in government environments. It isn't always feasible for everyone to know how-to.
 
 Fortunately it is all possible via GitHub itself. 
 
@@ -16,13 +16,17 @@ Fortunately it is all possible via GitHub itself.
 
 ### Step 1: 
 
+**Summary:** Locate the format-corpus repository. It is where we will begin our journey.
+
 If you're reading this Wiki then you've pretty much already completed Step 1. Find the [Open Preserve Format Corpus](https://github.com/openpreserve/format-corpus):
 
 ![OPF Format Corpus](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-home-page.png)
 
 ### Step 2: 
 
-Now you have to fork the repository into your existing, or new, GitHub account (it's like cloning, except the folks at Git already used clone for something else!). 
+**Summary:** Fork the repository to our own GitHub account. This is the way GitHub manages submissions to a project from an external source. This way we don't have to be part of the Open Preservation Foundation but we can still contribute. We can make also additions to the repository without impacting anyone else using the format-corpus. 
+
+Now you have to fork the repository into your existing, or new, GitHub account. A fork is like cloning, except the folks at Git already used the word clone for something else! 
 
 ![Choose to clone the repository](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-clone-one.png)
 
@@ -34,9 +38,11 @@ Confirmation can be seen that the repository has been forked when you look in th
 
      forked from openpreserve/format-corpus
 
-![Confirmation that the repository has been cloned](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-clone-three.png)
+![Confirmation that the repository has been forked](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-clone-three.png)
 
 ### Step 3:
+
+**Summary:** Create a 'branch' in your newly forked repository for each discrete set of files that you want to contribute. In most cases, this will just be a small one-off collection.
 
 The process we are following is called ['Creating a Pull Request'](https://help.github.com/articles/creating-a-pull-request/) and it is central to open source development using Git and GitHub. In fact! Once you crack this, you'll be one step closer to contributing to a whole host of projects! 
 
@@ -60,9 +66,13 @@ If you're happy the branch has been created, click the button that reads 'Create
 
 ### Step 4
 
-We need somewhere to add our files on this branch. Depending on the folder structure we want to use (I suggest we echo that telegraphed in the branch name).
+**Summary:** Now that we've set up a new branch, we have to create a place to put our files. To do this, we will create a README.md file with information about what we're submitting. Once we've done this we will also be able to attach our file, or files.
 
-After clicking 'Create new file' we can type in that directory structure using slashes to separate each part. 
+We need somewhere to add our files on this branch. Let's create a structure with the following path:
+
+     disk-images/hfs/artefactual
+
+After clicking 'Create new file' we can type it in. Directory names will appear in blue next to the input-box after each slash. 
 
 ![Initiate a new README.md](https://github.com/ross-spencer/opf-format-corpus-wiki/blob/master/images/format-corpus-initiate.png)
 
