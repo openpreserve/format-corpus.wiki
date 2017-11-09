@@ -1,10 +1,7 @@
 ## Contributing
 
 * [Without Needing to Know The Command Line](https://github.com/openpreserve/format-corpus/wiki/Contributing-Format-Samples-Without-Needing-to-Know-the-Command-Line)
-* [Notes on the Command Line Alternative](https://gist.github.com/ross-spencer/b25daaad9d99ef067b4d0ec58c718e26)*
-* [CurateCAMP 2012 Notes (Outdated)](https://wiki.curatecamp.org/index.php/Collecting_format_ID_test_files#How_to_add_files_to_the_corpus)
-
-***NB**: This still needs work to include branching.
+* [Without Needing to Know the Command Line [Video] ](https://www.youtube.com/watch?v=TrGTm2qTB3s) 
 
 ## Suggested Metadata
 
@@ -20,3 +17,9 @@
 
 * [Signature Development Utility (PRONOM)](http://www.nationalarchives.gov.uk/pronom/sigdev/index.htm)
 * [Signature Development Guide (TNA)](https://www.nationalarchives.gov.uk/documents/information-management/pronom-file-signature-research.pdf)
+
+## Legacy Links and Documentation
+
+* [Notes on the Command Line Alternative](https://gist.github.com/ross-spencer/b25daaad9d99ef067b4d0ec58c718e26)*
+* [CurateCAMP 2012 Notes](https://wiki.curatecamp.org/index.php/Collecting_format_ID_test_files#How_to_add_files_to_the_corpus)
+
